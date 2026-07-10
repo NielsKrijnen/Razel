@@ -1,5 +1,6 @@
 [workspace]
 members = [
-    "packages/razel"
-, "packages/sandbox"]
+    "packages/razel",
+    "packages/sandbox"
+]
 resolver = "2"
