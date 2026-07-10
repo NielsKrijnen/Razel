@@ -1,3 +1,6 @@
+use razel::Application;
+
 fn main() {
-    razel::print()
+    let app = Application::new();
+    app.run()
 }

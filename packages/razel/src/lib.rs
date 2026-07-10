@@ -1,3 +1,3 @@
-pub fn print() {
-    println!("Welcome to Razel Engine!\n")
-}
+mod razel;
+
+pub use razel::application::Application;
